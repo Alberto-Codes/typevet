@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.1](https://github.com/Alberto-Codes/typevet/compare/v0.11.0...v0.11.1) (2026-12-04)
+
+
+### Fixes
+
+* **deps:** refresh locked packages with known advisories ([#469](https://github.com/Alberto-Codes/typevet/issues/469)) ([0f04865](https://github.com/Alberto-Codes/typevet/commit/0f048650e4389a8bba820c9d806e76fc8d624a10))
+
 ## [0.11.0](https://github.com/Alberto-Codes/typevet/compare/v0.10.0...v0.11.0) (2026-10-25)
 
 
