@@ -1,0 +1,9 @@
+# Pass the verified checkpoint directory to vllm serve as the model.
+host: 127.0.0.1
+served-model-name: nemotron
+dtype: bfloat16
+max-num-seqs: 8
+enforce-eager: true
+attention-backend: FLASH_ATTN
+hf-overrides:
+  decision_attention_layout: state_sees_own_question

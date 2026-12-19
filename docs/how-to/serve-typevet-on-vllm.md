@@ -12,6 +12,8 @@ Use this page to run typevet generation and judgment against a vLLM
 OpenAI-compatible server. The steps follow the one tested pin from the
 [#170 live receipt](https://github.com/Alberto-Codes/typevet/issues/170#issuecomment-5884707915).
 
+For a native System One endpoint, follow [Serve Nemotron Decision on vLLM](serve-nemotron-on-vllm.md).
+
 ## Supported versions
 
 typevet supports one tested pin. Other versions are not tested.
