@@ -35,7 +35,9 @@ See [commit messages](commits.md) for the type vocabulary.
 2. release-please opens or updates a release pull request.
    The pull request sets the new version in `pyproject.toml` and `uv.lock`.
    It also adds a section to `CHANGELOG.md`.
-3. A maintainer merges the release pull request.
+3. A maintainer checks the version and changelog on the latest release commit.
+   Both [required checks](testing.md#ci-triggers) must pass after any lockfile update.
+   The maintainer resolves all review threads and selects **Squash and merge**.
    With `draft` and `force-tag-creation` set to `true`, release-please creates the version tag and a draft GitHub release.
 4. A maintainer edits and publishes the draft release.
 5. The published release runs `.github/workflows/publish.yml`.
