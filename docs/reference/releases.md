@@ -36,9 +36,8 @@ See [commit messages](commits.md) for the type vocabulary.
    The pull request sets the new version in `pyproject.toml` and `uv.lock`.
    It also adds a section to `CHANGELOG.md`.
 3. A maintainer merges the release pull request.
-   release-please then creates a draft GitHub release, because the config sets `draft` to `true`.
+   With `draft` and `force-tag-creation` set to `true`, release-please creates the version tag and a draft GitHub release.
 4. A maintainer edits and publishes the draft release.
-   GitHub creates the version tag at that moment.
 5. The published release runs `.github/workflows/publish.yml`.
    Nothing reaches PyPI before this step.
 
