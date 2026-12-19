@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.2](https://github.com/Alberto-Codes/typevet/compare/v0.11.1...v0.11.2) (2026-12-19)
+
+
+### Documentation
+
+* explain protected main for contributors and release maintainers ([#482](https://github.com/Alberto-Codes/typevet/issues/482)) ([58f73c9](https://github.com/Alberto-Codes/typevet/commit/58f73c9fb565a7d0b514c705a5891d3bee574305)), refs [#480](https://github.com/Alberto-Codes/typevet/issues/480)
+* **serving:** deploy Nemotron Decision on one GPU ([#478](https://github.com/Alberto-Codes/typevet/issues/478)) ([91c3f1d](https://github.com/Alberto-Codes/typevet/commit/91c3f1d9b971a69f2e2413c010c3199e73a42128)), refs [#472](https://github.com/Alberto-Codes/typevet/issues/472) [#473](https://github.com/Alberto-Codes/typevet/issues/473)
+
 ## [0.11.1](https://github.com/Alberto-Codes/typevet/compare/v0.11.0...v0.11.1) (2026-12-04)
 
 
