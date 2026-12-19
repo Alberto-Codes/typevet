@@ -114,9 +114,22 @@ contracts in `pyproject.toml` are unrelated to pytest ``contract`` markers.
 
 ## CI triggers
 
-The `quality gates` workflow runs both hook stages on a pull request and on a
-push to `main`. It skips a change that touches only `docs/**`, Markdown files,
-`_bmad-output/**` or `mkdocs.yml`. In CI the commit stage sets `SKIP=pytest`.
+The `main-protection` ruleset requires a pull request to change `main`.
+Every pull request to `main` runs two required GitHub Actions checks.
+This includes documentation and release pull requests.
+
+- `gates` runs both hook stages in the [quality gates workflow](https://github.com/Alberto-Codes/typevet/blob/main/.github/workflows/ci.yml).
+- `analyze` runs [CodeQL](https://github.com/Alberto-Codes/typevet/blob/main/.github/workflows/codeql.yml) on Python.
+
+Run `gh pr checks --required` on the topic branch to see both results.
+Resolve all review threads before the squash merge.
+GitHub blocks direct pushes, force pushes and deletion of `main`.
+The ruleset has no bypass actors.
+
+CodeQL also runs on pushes to `main` and each week.
+On a push to `main`, the quality gates workflow skips changes confined to
+`docs/**`, Markdown files, `_bmad-output/**` or `mkdocs.yml`.
+In CI the commit stage sets `SKIP=pytest`.
 The push stage runs the same suite with the coverage floor on the same tree.
 Local hooks keep both stages. The `documentation` workflow runs on a push
 that changes an input the site reads. The `judgevet latest` workflow runs daily

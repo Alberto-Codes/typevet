@@ -322,5 +322,11 @@ A delegated session does not run `git checkout`, `git restore`, `git reset`,
 file its task did not name. Unrelated modifications in the tree belong to
 someone else; leave them and mention them in the summary.
 
-Default branch is `main`. Prefer one commit per finished slice on `main` once
-hooks exist. Never pass `--no-verify`.
+The default branch `main` is protected. Use a topic branch and a pull request
+for every change, including documentation and releases. Keep one commit per
+finished slice. Run the local hooks. Never pass `--no-verify`.
+
+Require `gates` and `analyze` on the current PR head. Resolve every review
+thread. Squash the reviewed head with a Conventional Commit title. Keep the
+issue footers and attribution trailers in the squash message. Verify the
+merged tree and the applicable main workflows. No actor can bypass these rules.
